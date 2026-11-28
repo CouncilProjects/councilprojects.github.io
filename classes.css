@@ -1,0 +1,52 @@
+.chip {
+  border: solid var(--chip-color, green) 1px;
+  background-color: color-mix(
+    in srgb,
+    var(--chip-color, green) 15%,
+    transparent
+  );
+  color: var(--chip-color, green);
+  border-radius: 100px;
+  text-align: center;
+  padding: 4px 12px;
+  width: max-content;
+}
+
+body {
+  position: relative;
+}
+
+.main-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 80%;
+  margin: 2rem auto;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+}
+
+.side-column {
+  flex: 1;
+  max-width: 20%;
+}
+
+.center-column {
+  flex: 0 0 60%;
+  max-width: 60%;
+  display: flex;
+  flex-direction: column;
+}
+
+.chip-holder {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  max-width: 100%;
+}
