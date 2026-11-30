@@ -6,6 +6,7 @@ appCardTemplate.innerHTML = `
               
             </p>
                         <div>
+              <div style="font-size: 0.85rem; opacity: 0.8; margin-bottom: 0.5rem;" id="release-info"></div>
               <h4>Platforms available for download</h4>
               <details>
                 <summary>Windows</summary>
@@ -171,8 +172,19 @@ function appCardFetchRelease(user, repo, elem) {
   fetch(`https://api.github.com/repos/${user}/${repo}/releases/latest`)
     .then((res) => res.json())
     .then((data) => {
-      if (!data || !data.assets) return;
+      if (!data) return;
       console.log(data);
+      if (data.tag_name && data.published_at) {
+        const date = new Date(data.published_at);
+        const monthYear = date.toLocaleDateString("en-US", {
+          month: "long",
+          year: "numeric",
+        });
+        const infoEl = elem.querySelector("#release-info");
+        if (infoEl)
+          infoEl.textContent = `${data.tag_name} · updated ${monthYear}`;
+      }
+      if (!data.assets) return;
       data.assets.forEach((asset) => {
         const name = asset.name.toLowerCase();
         const url = asset.browser_download_url;
