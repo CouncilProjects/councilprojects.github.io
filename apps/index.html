@@ -30,10 +30,18 @@
             user="CouncilProjects"
             repo="liars_quiz"
           ></app-card>
+          <app-card
+            id="grassland-card"
+            name="Grassland war"
+            description="A simple old school top down game. Defeat the enemies as fast as possible."
+            user="CouncilProjects"
+            repo="grassland-war"
+          ></app-card>
         </div>
       </div>
     </main>
     <script>
+      //fetchReleases("CouncilProjects", "liars_quiz", "liars");
       let cardLiars = document.getElementById("liar-card");
       cardLiars.previews = [
         "../images/apps/liarsparty/imposter.png",
@@ -41,6 +49,15 @@
         "../images/apps/liarsparty/descriptions.png",
         "../images/apps/liarsparty/games.png",
         "../images/apps/liarsparty/choice.png",
+      ];
+      let cardGrass = document.getElementById("grassland-card");
+      cardGrass.previews = [
+        "../images/apps/grassland/play1.png",
+        "../images/apps/grassland/play2.png",
+        "../images/apps/grassland/play3.png",
+        "../images/apps/grassland/play4.png",
+        "../images/apps/grassland/achivments.png",
+        "../images/apps/grassland/enchants.png",
       ];
     </script>
   </body>
