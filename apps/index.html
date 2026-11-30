@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="light dark" />
     <link rel="stylesheet" href="../css/pico.cyan.min.css" />
     <link rel="stylesheet" href="./classes.css" />
-    <script src="./fetchReleash.js"></script>
+    <script src="../components/app-card.js"></script>
     <title>Download my apps</title>
   </head>
   <body>
@@ -16,95 +16,32 @@
           <div>
             <h1>Download my apps</h1>
             <p>Here you can see and download my apps if you want.</p>
-          </div>
-          <article>
-            <h3>Liars party</h3>
-            <p>
-              A collection of small offline party games you can enjoy with your
-              friends.
-            </p>
-            <p>
+            <!--<p>
               If you are interested in me as a developer, go
               <a href="../index.html">here</a>.
-            </p>
-            <div>
-              <h4>Platforms available for download</h4>
-              <details>
-                <summary>Windows</summary>
-                <ul>
-                  <li><a id="liars-win-exe" href="#">Download .exe</a></li>
-                  <li><a id="liars-win-msi" href="#">Download .msi</a></li>
-                </ul>
-              </details>
-              <details>
-                <summary>Android</summary>
-                <ul>
-                  <li><a id="liars-android-apk" href="#">Download .apk</a></li>
-                </ul>
-              </details>
-              <details>
-                <summary>Linux</summary>
-                <ul>
-                  <li><a id="liars-linux-deb" href="#">Download .deb</a></li>
-                  <li><a id="liars-linux-rpm" href="#">Download .rpm</a></li>
-                  <li>
-                    <a id="liars-linux-appimage" href="#">Download .appimage</a>
-                  </li>
-                </ul>
-              </details>
-            </div>
-            <div class="marquee">
-              <div class="marquee_header">Some previews</div>
-              <div class="marquee__inner">
-                <div class="marquee__group">
-                  <img
-                    src="../images/apps/liarsparty/imposter.png"
-                    width=""
-                    height=""
-                    alt=""
-                  />
-                  <img
-                    src="../images/apps/liarsparty/imposter_interogation.png"
-                    width=""
-                    height=""
-                    alt=""
-                  />
-                  <img
-                    src="../images/apps/liarsparty/descriptions.png"
-                    width=""
-                    height=""
-                    alt=""
-                  />
-                </div>
 
-                <div class="marquee__group">
-                  <img
-                    src="../images/apps/liarsparty/imposter.png"
-                    width=""
-                    height=""
-                    alt=""
-                  />
-                  <img
-                    src="../images/apps/liarsparty/imposter_interogation.png"
-                    width=""
-                    height=""
-                    alt=""
-                  />
-                  <img
-                    src="../images/apps/liarsparty/descriptions.png"
-                    width=""
-                    height=""
-                    alt=""
-                  />
-                </div>
               </div>
             </div>
-          </article>
+          </div>
+          <app-card
+            id="liar-card"
+            name="Liars party"
+            description="A collection of party games for the whole group to enjoy"
+            user="CouncilProjects"
+            repo="liars_quiz"
+          ></app-card>
         </div>
       </div>
     </main>
     <script>
-      fetchReleases("CouncilProjects", "liars_quiz", "liars");
+      let cardLiars = document.getElementById("liar-card");
+      cardLiars.previews = [
+        "../images/apps/liarsparty/imposter.png",
+        "../images/apps/liarsparty/imposter_interogation.png",
+        "../images/apps/liarsparty/descriptions.png",
+        "../images/apps/liarsparty/games.png",
+        "../images/apps/liarsparty/choice.png",
+      ];
     </script>
   </body>
 </html>

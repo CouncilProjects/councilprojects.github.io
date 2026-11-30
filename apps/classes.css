@@ -51,6 +51,10 @@
   animation: marquee 15s linear infinite;
 }
 
+.marquee:hover .marquee__inner {
+  animation-play-state: paused;
+}
+
 .marquee__group {
   display: flex;
 }
