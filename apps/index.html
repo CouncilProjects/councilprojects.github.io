@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="../css/pico.cyan.min.css" />
     <link rel="stylesheet" href="./classes.css" />
     <script src="../components/app-card.js"></script>
+    <script src="./search.js" defer></script>
     <title>Download my apps</title>
   </head>
   <body>
@@ -19,7 +20,19 @@
             <!--<p>
               If you are interested in me as a developer, go
               <a href="../index.html">here</a>.
+            </p> -->
+            <div class="search-block">
+              <span>Searching for something ?</span>
 
+              <div class="search-input-wrapper">
+                <input
+                  type="text"
+                  id="search-input"
+                  value=""
+                  placeholder="Search an app name"
+                  aria-describedby="no-match"
+                />
+                <small id="no-match">There are no matches</small>
               </div>
             </div>
           </div>
